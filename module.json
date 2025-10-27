@@ -1,0 +1,27 @@
+{
+  "id": "keep-chatform",
+  "title": "Keep ChatForm",
+  "description": "Keeps the sidebar chat form visible even when the chat is popped out.",
+  "authors": [
+    {
+      "name": "Jean.N"
+    }
+  ],
+  "url": "https://github.com/jeannjeann/keep-chatform-fvtt",
+  "readme": "README.md",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.350",
+    "maximum": "13"
+  },
+  "esmodules": [
+    "module/kcf.mjs"
+  ],
+  "styles": [
+    "css/kcf.css"
+  ],
+  "manifest": "https://github.com/jeannjeann/keep-chatform-fvtt/releases/download/1.0.0/module.json",
+  "download": "https://github.com/jeannjeann/keep-chatform-fvtt/releases/download/1.0.0/module.zip"
+
+}
